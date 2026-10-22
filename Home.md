@@ -13,3 +13,5 @@ Wikis.
 * Concept: концепция выбранной идеи, устав, классификация, ограничения, экономика
 (точка безубыточности, NPV). https://github.com/Kondrat-Sys/project/wiki/Concept
 * Stakeholders: реестр заинтересованных сторон и матрица «интерес/влияние». https://github.com/Kondrat-Sys/project/wiki/Stakeholders
+* Team: https://github.com/Kondrat-Sys/project/wiki/Team
+* Development: https://github.com/Kondrat-Sys/project/wiki/Development
