@@ -8,7 +8,7 @@ Wikis.
 ## **Контент Wiki**
 * Home: краткое описание лабораторной, ссылки на страницы Wiki, список
 участников.
-* Ideas: 3 идеи с полными описаниями (по шаблону). https://github.com/Kondrat-Sys/project/wiki/Ideas
+* Ideas: 3 идеи с полными описаниями. [Ideas](Ideas)
 * Evaluation: таблицы оценок, расчёты, выбранная идея и обоснование. https://github.com/Kondrat-Sys/project/wiki/Evaluation
 * Concept: концепция выбранной идеи, устав, классификация, ограничения, экономика
 (точка безубыточности, NPV). https://github.com/Kondrat-Sys/project/wiki/Concept
