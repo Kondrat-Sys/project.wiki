@@ -9,9 +9,10 @@ Wikis.
 * Home: краткое описание лабораторной, ссылки на страницы Wiki, список
 участников.
 * Ideas: 3 идеи с полными описаниями. [Ideas](Ideas)
-* Evaluation: таблицы оценок, расчёты, выбранная идея и обоснование. https://github.com/Kondrat-Sys/project/wiki/Evaluation
+* Evaluation: таблицы оценок, расчёты, выбранная идея и обоснование. [Evaluation](Evaluation)
 * Concept: концепция выбранной идеи, устав, классификация, ограничения, экономика
-(точка безубыточности, NPV). https://github.com/Kondrat-Sys/project/wiki/Concept
-* Stakeholders: реестр заинтересованных сторон и матрица «интерес/влияние». https://github.com/Kondrat-Sys/project/wiki/Stakeholders
-* Team: https://github.com/Kondrat-Sys/project/wiki/Team
-* Development: https://github.com/Kondrat-Sys/project/wiki/Development
+(точка безубыточности, NPV). [Concept](Concept)
+* Stakeholders: реестр заинтересованных сторон и матрица «интерес/влияние». [Stakeholders](Stakeholders)
+* Team: [Team](Team)
+* Development: [Development](Development)
+* Non-functional-requirements: [Non-functional-requirements](Non-functional-requirements)
