@@ -18,4 +18,4 @@ EVM | Показатели PV, EV, AC, SV, CV, SPI и CPI
 
 Ссылка на график: https://github.com/users/Kondrat-Sys/projects/1/insights/2
 
-Ссылка на таблицу https://docs.google.com/spreadsheets/d/1VPhzPVgORR32OKFHv745GGNk_jxhqL_I/edit?usp=sharing&ouid=115924264582742525672&rtpof=true&sd=true
+Ссылка на таблицу https://docs.google.com/spreadsheets/d/1YMX0dZ7wSrC2XRHJkSCt0MDQGDJggdvx/edit?usp=sharing&ouid=115924264582742525672&rtpof=true&sd=true
