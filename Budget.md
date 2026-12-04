@@ -13,6 +13,9 @@ EVM | Показатели PV, EV, AC, SV, CV, SPI и CPI
 
 <h3><span>Вывод по EVM</span></h3><p><code><span>SPI &lt; 1</span></code><span>, поэтому фактическое выполнение проекта немного отстаёт от запланированного объёма работ.</span></p><p><code><span>CPI &lt; 1</span></code><span>, поэтому затраты на данный момент несколько выше стоимости фактически выполненных работ.</span></p><p><span>Таким образом, на контрольной точке проект имеет небольшое отставание от плана и перерасход относительно освоенного объёма. Необходимо контролировать выполнение задач и дальнейшие затраты проекта.</span></p><h2><span>Общий вывод</span></h2><p><span>Общий плановый бюджет проекта «ИИ-чекер» составляет </span><strong><span>354 000 ₽</span></strong><span>, а общий объём трудозатрат — </span><strong><span>158 часов</span></strong><span>.</span></p><p><span>Основная часть трудозатрат приходится на этап программирования — </span><strong><span>90 часов (57,0%)</span></strong><span>. Анализ составляет </span><strong><span>14 часов (8,9%)</span></strong><span>, проектирование — </span><strong><span>30 часов (19,0%)</span></strong><span>, тестирование — </span><strong><span>24 часа (15,2%)</span></strong><span>.</span></p><p><span>Данные Google Sheets согласованы с GitHub Project и графиком Insights по сумме </span><code><span>Estimate</span></code><span>.</span></p><p><span>Расчёт EVM показывает небольшое отставание от плана и необходимость контролировать дальнейшие затраты проекта.</span></p><!--EndFragment-->
 
-<h2>Ссылка на таблицу https://docs.google.com/spreadsheets/d/1VPhzPVgORR32OKFHv745GGNk_jxhqL_I/edit?usp=sharing&ouid=115924264582742525672&rtpof=true&sd=true</h2>
 </body>
 </html>
+
+Ссылка на график: https://github.com/users/Kondrat-Sys/projects/1/insights/2
+
+Ссылка на таблицу https://docs.google.com/spreadsheets/d/1VPhzPVgORR32OKFHv745GGNk_jxhqL_I/edit?usp=sharing&ouid=115924264582742525672&rtpof=true&sd=true
