@@ -17,3 +17,4 @@ Wikis.
 * Development: [Development](Development)
 * Non-functional-requirements: [Non-functional-requirements](Non-functional-requirements)
 * WBS [WBS](WBS)
+* Budget: [Budget](Budget)
