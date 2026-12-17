@@ -18,3 +18,4 @@ Wikis.
 * Non-functional-requirements: [Non-functional-requirements](Non-functional-requirements)
 * WBS [WBS](WBS)
 * Budget: [Budget](Budget)
+* Pages: [Pages](Pages)
